@@ -17,7 +17,7 @@ export default function Page() {
         <dd>お問い合わせフォームよりご連絡ください。</dd>
         <dt>販売価格</dt>
         <dd>
-          {PLAN.name}（利用規約上の名称：{PLAN.legacyName}） 月額{yen(PLAN.monthly)}（税込）（料金ページに記載）。診察料は無料です。
+          {PLAN.name}（利用規約上の名称：{PLAN.legacyName}） 月額{yen(PLAN.monthly)}（税込）（料金ページに記載）。
         </dd>
         <dt>商品代金以外の必要料金</dt>
         <dd>

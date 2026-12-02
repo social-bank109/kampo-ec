@@ -20,7 +20,7 @@ export default function FirstPayment({ title = "はじめてのお支払い", st
           <strong>
             {yen(FIRST_PAYMENT.withoutPrescription)}（{TAX_LABEL}）
           </strong>
-          <small>システム利用料のみ（診察料はかかりません）</small>
+          <small>システム利用料のみ</small>
         </dd>
       </dl>
       <span className="small-note">

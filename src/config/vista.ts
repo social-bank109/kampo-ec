@@ -61,7 +61,7 @@ export const PLAN = {
   taxIncluded: true,
   /**
    * 料金体系（2026/12/02 事業責任者の指示で変更）
-   * ・診察料は無料（処方の有無にかかわらず）
+   * ・診察料の表記はサイト上に出さない（2026/12/02 指示）
    * ・送料：お届け1回ごとに別途
    * ・システム利用料：診察1回ごとに別途（処方がない場合もかかる）— 2026/12/02 修正
    */
@@ -108,12 +108,6 @@ export const FEE_ROWS: FeeRow[] = [
     status: "current",
   },
   {
-    label: "診察料",
-    value: "無料",
-    note: "初診・再診とも、処方の有無にかかわらず診察料はかかりません。",
-    status: "current",
-  },
-  {
     label: "送料",
     value: `${yen(PLAN.shippingFee)}（${TAX_LABEL}）／お届け1回ごと`,
     note: "初回は30日分、継続時は原則90日分をまとめてお届けします。",
@@ -134,7 +128,7 @@ export const FEE_ROWS: FeeRow[] = [
   {
     label: "再診",
     value: "初回処方の約1か月後、以降は原則3か月ごと",
-    note: `再診の診察料はかかりません。再診のたびにシステム利用料${yen(PLAN.systemFee)}（${TAX_LABEL}）がかかります。`,
+    note: `再診のたびにシステム利用料${yen(PLAN.systemFee)}（${TAX_LABEL}）がかかります。`,
     status: "current",
   },
   {
@@ -260,7 +254,7 @@ const FAQ: Record<string, FaqItem> = {
   line_cost: {
     id: "line_cost",
     q: "LINEを追加すると費用は発生しますか？",
-    a: `LINEの友だち追加や予約の時点では費用は発生しません。診察料は無料です。初回のお支払いは、処方がある場合は${yen(FIRST_PAYMENT.withPrescription)}（月額${yen(PLAN.monthly)}＋送料${yen(PLAN.shippingFee)}＋システム利用料${yen(PLAN.systemFee)}、${TAX_LABEL}）、処方がない場合はシステム利用料${yen(PLAN.systemFee)}（${TAX_LABEL}）のみです。システム利用料は再診時を含め、診察のたびにかかります。`,
+    a: `LINEの友だち追加や予約の時点では費用は発生しません。初回のお支払いは、処方がある場合は${yen(FIRST_PAYMENT.withPrescription)}（月額${yen(PLAN.monthly)}＋送料${yen(PLAN.shippingFee)}＋システム利用料${yen(PLAN.systemFee)}、${TAX_LABEL}）、処方がない場合はシステム利用料${yen(PLAN.systemFee)}（${TAX_LABEL}）のみです。システム利用料は再診時を含め、診察のたびにかかります。`,
   },
   insurance: {
     id: "insurance",
