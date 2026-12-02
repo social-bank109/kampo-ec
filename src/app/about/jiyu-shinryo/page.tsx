@@ -29,7 +29,7 @@ export default function Page() {
 
       <h2>処方されない場合</h2>
       <p>
-        診察料は無料です。医師の診察の結果、漢方薬を処方しない判断となった場合は、初回システム利用料{yen(PLAN.initialSystemFee)}（税込）のみがかかります。
+        診察料は無料です。医師の診察の結果、漢方薬を処方しない判断となった場合は、システム利用料{yen(PLAN.systemFee)}（税込）のみがかかります。
       </p>
       <p>
         ニキビの状態によっては、皮膚科での標準的な治療や対面での診療が適切な場合があります。オンライン診療や漢方がすべての肌の悩みに適しているわけではありません。
@@ -43,7 +43,7 @@ export default function Page() {
 
       <h2>費用</h2>
       <p>
-        費用は、{PLAN.name}（利用規約上の名称：{PLAN.legacyName}） 月額{yen(PLAN.monthly)}（税込）です。現在はこの1プランのみでご案内しています。別途、送料{yen(PLAN.shippingFee)}（税込・お届け1回ごと）と、初回のみシステム利用料{yen(PLAN.initialSystemFee)}（税込）がかかります。
+        費用は、{PLAN.name}（利用規約上の名称：{PLAN.legacyName}） 月額{yen(PLAN.monthly)}（税込）です。現在はこの1プランのみでご案内しています。別途、送料{yen(PLAN.shippingFee)}（税込・お届け1回ごと）と、システム利用料{yen(PLAN.systemFee)}（税込・診察1回ごと）がかかります。
         処方内容、診療頻度、配送頻度は、医師の判断および利用者の状態により異なります。
       </p>
       <p>

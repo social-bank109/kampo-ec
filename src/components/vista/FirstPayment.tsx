@@ -12,7 +12,7 @@ export default function FirstPayment({ title = "はじめてのお支払い", st
             {yen(FIRST_PAYMENT.withPrescription)}（{TAX_LABEL}）
           </strong>
           <small>
-            月額{yen(PLAN.monthly)}＋送料{yen(PLAN.shippingFee)}＋初回システム利用料{yen(PLAN.initialSystemFee)}
+            月額{yen(PLAN.monthly)}＋送料{yen(PLAN.shippingFee)}＋システム利用料{yen(PLAN.systemFee)}
           </small>
         </dd>
         <dt>処方なしの場合</dt>
@@ -20,10 +20,12 @@ export default function FirstPayment({ title = "はじめてのお支払い", st
           <strong>
             {yen(FIRST_PAYMENT.withoutPrescription)}（{TAX_LABEL}）
           </strong>
-          <small>初回システム利用料のみ（診察料はかかりません）</small>
+          <small>システム利用料のみ（診察料はかかりません）</small>
         </dd>
       </dl>
-      <span className="small-note">LINE追加・予約の時点では費用は発生しません。</span>
+      <span className="small-note">
+        システム利用料は再診時を含め、診察のたびにかかります。LINE追加・予約の時点では費用は発生しません。
+      </span>
     </div>
   );
 }

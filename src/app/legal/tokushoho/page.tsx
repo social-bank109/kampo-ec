@@ -21,7 +21,7 @@ export default function Page() {
         </dd>
         <dt>商品代金以外の必要料金</dt>
         <dd>
-          送料 {yen(PLAN.shippingFee)}（税込）／お届け1回ごと。初回システム利用料 {yen(PLAN.initialSystemFee)}（税込）／初回のみ（処方がない場合もかかります）。
+          送料 {yen(PLAN.shippingFee)}（税込）／お届け1回ごと。システム利用料 {yen(PLAN.systemFee)}（税込）／診察1回ごと（初診・再診とも。処方がない場合もかかります）。
           初回のお支払いは、処方ありの場合 {yen(FIRST_PAYMENT.withPrescription)}（税込）、処方なしの場合 {yen(FIRST_PAYMENT.withoutPrescription)}（税込）です。
         </dd>
         <dt>支払方法</dt>
