@@ -97,7 +97,7 @@ export default function HomePage() {
             <p className="small-note" style={{ margin: 0 }}>
               {LINE_CTA_NOTE}
               <br />
-              別途、送料{yen(PLAN.shippingFee)}・システム利用料{yen(PLAN.systemFee)}（{TAX_LABEL}・診察ごと）。自由診療です。
+              別途、送料{yen(PLAN.shippingFee)}・診察料・システム利用料{yen(PLAN.systemFee)}（{TAX_LABEL}・診察ごと）。自由診療です。
             </p>
           </div>
         </div>

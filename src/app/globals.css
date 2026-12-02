@@ -2678,3 +2678,11 @@ picture {
     margin-bottom: 8px;
   }
 }
+.price-notes {
+  list-style: none;
+  padding: 12px 18px;
+}
+.price-notes li {
+  font-size: 12.5px;
+  line-height: 1.85;
+}

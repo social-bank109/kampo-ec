@@ -43,7 +43,7 @@ export default function PricingPage() {
             </ul>
             <LineCTA position="pricing" />
             <p className="small-note">{LINE_CTA_NOTE}</p>
-            <FirstPayment title="はじめてのお支払い（初回総額）" />
+            <FirstPayment />
           </div>
         </div>
       </section>

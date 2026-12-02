@@ -1,5 +1,5 @@
 import LegalPage from "@/components/LegalPage";
-import { FIRST_PAYMENT, PLAN, yen } from "@/config/vista";
+import { PLAN, yen } from "@/config/vista";
 
 export const metadata = { title: "特定商取引法に基づく表記" };
 
@@ -21,8 +21,7 @@ export default function Page() {
         </dd>
         <dt>商品代金以外の必要料金</dt>
         <dd>
-          送料 {yen(PLAN.shippingFee)}（税込）／お届け1回ごと。システム利用料 {yen(PLAN.systemFee)}（税込）／診察1回ごと（初診・再診とも。処方がない場合もかかります）。
-          初回のお支払いは、処方ありの場合 {yen(FIRST_PAYMENT.withPrescription)}（税込）、処方なしの場合 {yen(FIRST_PAYMENT.withoutPrescription)}（税込）です。
+          送料 {yen(PLAN.shippingFee)}（税込）／お届け1回ごと。診察料・システム利用料 {yen(PLAN.systemFee)}（税込）／診察1回ごと（初診・再診とも。処方がない場合もかかります）。
         </dd>
         <dt>支払方法</dt>
         <dd>クレジットカード等（実装時に確定）</dd>
