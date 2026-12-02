@@ -3,6 +3,7 @@ import { FEE_ROWS, LINE_CTA_NOTE, PLAN, TAX_LABEL, yen } from "@/config/vista";
 import SiteShell from "@/components/vista/SiteShell";
 import PageHero from "@/components/vista/PageHero";
 import LineCTA from "@/components/vista/LineCTA";
+import FirstPayment from "@/components/vista/FirstPayment";
 import SectionHeading from "@/components/vista/SectionHeading";
 import DisclosureNotice from "@/components/vista/DisclosureNotice";
 
@@ -42,17 +43,7 @@ export default function PricingPage() {
             </ul>
             <LineCTA position="pricing" />
             <p className="small-note">{LINE_CTA_NOTE}</p>
-            <div className="price-first">
-              <b>はじめてのお支払い（初回総額）</b>
-              <br />
-              処方ありの場合：{yen(PLAN.monthly)}（{TAX_LABEL}）
-              <br />
-              処方なしの場合：診察料{yen(PLAN.noPrescriptionFee)}（{TAX_LABEL}）
-              <br />
-              <span className="small-note">
-                LINEの友だち追加・予約の時点では費用は発生しません。お支払いは診療後です。
-              </span>
-            </div>
+            <FirstPayment title="はじめてのお支払い（初回総額）" />
           </div>
         </div>
       </section>

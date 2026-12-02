@@ -2642,3 +2642,39 @@ picture {
   color: #82736d !important;
   line-height: 1.9 !important;
 }
+
+/* はじめてのお支払い */
+.first-pay {
+  margin: 8px 0 8px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 6px 14px;
+  align-items: baseline;
+}
+.first-pay dt {
+  font-size: 12.5px;
+  color: #6f625b;
+  white-space: nowrap;
+}
+.first-pay dd {
+  margin: 0;
+}
+.first-pay strong {
+  font: 600 15px var(--sans);
+  color: var(--ink);
+}
+.first-pay small {
+  display: block;
+  font-size: 11.5px;
+  color: #82736d;
+  line-height: 1.6;
+}
+@media (max-width: 420px) {
+  .first-pay {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+  .first-pay dd {
+    margin-bottom: 8px;
+  }
+}

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CONSULT_SETUP, MAKEUP_TEXT, FAQ_FLOW_ITEMS, FLOW_STEPS, LINE_CTA_NOTE, PLAN, TAX_LABEL, yen } from "@/config/vista";
 import SiteShell from "@/components/vista/SiteShell";
 import LineCTA from "@/components/vista/LineCTA";
+import FirstPayment from "@/components/vista/FirstPayment";
 import SectionHeading from "@/components/vista/SectionHeading";
 import VistaImage from "@/components/vista/VistaImage";
 import FAQAccordion from "@/components/vista/FAQAccordion";
@@ -229,15 +230,9 @@ export default function FlowPage() {
         <section className="flow-step" id="step-payment">
           <StepHead index={4}>診療後、オンラインでお支払い</StepHead>
           <p>診療・処方内容と料金をご確認いただいたうえで、案内に従ってオンライン決済を行います。</p>
-          <div className="price-first" style={{ margin: "16px 0 0", maxWidth: "none" }}>
-            処方ありの場合：{PLAN.name} 月額{yen(PLAN.monthly)}（{TAX_LABEL}）
-            <br />
-            処方なしの場合：診察料{yen(PLAN.noPrescriptionFee)}（{TAX_LABEL}）
-            <br />
-            <span className="small-note">LINEの友だち追加・予約の時点では費用は発生しません。</span>
-          </div>
+          <FirstPayment style={{ margin: "16px 0 0", maxWidth: "none" }} />
           <p className="flow-step__note">
-            お支払い方法や配送料などの詳細は、
+            お支払い方法や、継続時の送料などの詳細は、
             <Link className="text-link" href="/pricing">
               料金ページ
             </Link>

@@ -53,7 +53,9 @@ export default function Page() {
       <p>
         {PLAN.name}（利用規約上の名称：{PLAN.legacyName}） 月額{yen(PLAN.monthly)}（税込）。現在は本プランのみでご案内しています。
       </p>
-      <p>医師の診察の結果、漢方薬を処方しない判断となった場合は、診察料3,300円（税込）がかかります。</p>
+      <p>
+        診察料は無料です。別途、送料{yen(PLAN.shippingFee)}（税込・お届け1回ごと）と、初回のみシステム利用料{yen(PLAN.initialSystemFee)}（税込）がかかります。医師の診察の結果、漢方薬を処方しない判断となった場合は、初回システム利用料のみがかかります。
+      </p>
       <p>
         費用の詳細は<Link href="/pricing">料金ページ</Link>をご確認ください。
       </p>

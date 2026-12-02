@@ -1,5 +1,5 @@
 import LegalPage from "@/components/LegalPage";
-import { PLAN } from "@/config/vista";
+import { FIRST_PAYMENT, PLAN, yen } from "@/config/vista";
 
 export const metadata = { title: "特定商取引法に基づく表記" };
 
@@ -17,7 +17,12 @@ export default function Page() {
         <dd>お問い合わせフォームよりご連絡ください。</dd>
         <dt>販売価格</dt>
         <dd>
-          {PLAN.name}（利用規約上の名称：{PLAN.legacyName}） 月額6,980円（税込）（料金ページに記載）。医師の診察の結果、漢方薬を処方しない判断となった場合は診察料3,300円（税込）。
+          {PLAN.name}（利用規約上の名称：{PLAN.legacyName}） 月額{yen(PLAN.monthly)}（税込）（料金ページに記載）。診察料は無料です。
+        </dd>
+        <dt>商品代金以外の必要料金</dt>
+        <dd>
+          送料 {yen(PLAN.shippingFee)}（税込）／お届け1回ごと。初回システム利用料 {yen(PLAN.initialSystemFee)}（税込）／初回のみ（処方がない場合もかかります）。
+          初回のお支払いは、処方ありの場合 {yen(FIRST_PAYMENT.withPrescription)}（税込）、処方なしの場合 {yen(FIRST_PAYMENT.withoutPrescription)}（税込）です。
         </dd>
         <dt>支払方法</dt>
         <dd>クレジットカード等（実装時に確定）</dd>

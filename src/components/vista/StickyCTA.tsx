@@ -7,7 +7,7 @@ export default function StickyCTA() {
     <div className="sticky-cta">
       <div className="sticky-cta__price" aria-hidden="true">
         <b>¥{PLAN.monthly.toLocaleString("ja-JP")}</b>
-        <span>/月（{TAX_LABEL}）</span>
+        <span>/月（{TAX_LABEL}）送料別</span>
       </div>
       <LineCTA position="sticky" />
     </div>

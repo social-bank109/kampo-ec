@@ -15,6 +15,7 @@ import {
 } from "@/config/vista";
 import SiteShell from "@/components/vista/SiteShell";
 import LineCTA from "@/components/vista/LineCTA";
+import FirstPayment from "@/components/vista/FirstPayment";
 import VistaImage from "@/components/vista/VistaImage";
 import SectionHeading from "@/components/vista/SectionHeading";
 import KampoCard from "@/components/vista/KampoCard";
@@ -96,7 +97,7 @@ export default function HomePage() {
             <p className="small-note" style={{ margin: 0 }}>
               {LINE_CTA_NOTE}
               <br />
-              処方なしの場合は診察料{yen(PLAN.noPrescriptionFee)}（{TAX_LABEL}）。自由診療です。
+              診察料は無料。別途、送料{yen(PLAN.shippingFee)}・初回システム利用料{yen(PLAN.initialSystemFee)}（{TAX_LABEL}）。自由診療です。
             </p>
           </div>
         </div>
@@ -318,15 +319,7 @@ export default function HomePage() {
             </ul>
             <LineCTA position="pricing" />
             <p className="small-note">{LINE_CTA_NOTE}</p>
-            <div className="price-first">
-              <b>はじめてのお支払い</b>
-              <br />
-              処方ありの場合：{yen(PLAN.monthly)}（{TAX_LABEL}）
-              <br />
-              処方なしの場合：診察料{yen(PLAN.noPrescriptionFee)}（{TAX_LABEL}）
-              <br />
-              <span className="small-note">LINE追加・予約の時点では費用は発生しません。</span>
-            </div>
+            <FirstPayment />
           </div>
           <p className="small-note" style={{ marginTop: 18 }}>
             再診・配送・お支払い方法・解約条件などの詳細は
